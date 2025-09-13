@@ -2,9 +2,9 @@
 
 A modern, responsive travel website showcasing curated luxury destinations with a premium user experience. Built with React, TypeScript, and Tailwind CSS.
 
-## 🚀 Live Demo
+<!-- ## 🚀 Live Demo
 
-**URL**: [https://lovable.dev/projects/94f4458e-231d-45ab-b869-5f4b101af094](https://lovable.dev/projects/94f4458e-231d-45ab-b869-5f4b101af094)
+**URL**: [link here) -->
 
 ## ✨ Features
 
@@ -162,27 +162,19 @@ const buttonVariants = cva("base-styles", {
 
 ## 🚀 Deployment Options
 
-### Lovable Platform (Recommended)
-1. Click **Publish** in the Lovable editor
-2. Your site will be live instantly with SSL
-
-### Custom Domain
-1. Navigate to Project > Settings > Domains in Lovable
-2. Connect your custom domain
-3. DNS configuration will be provided
 
 ### Self-Hosting
 The project generates standard web assets that can be deployed anywhere:
 - Vercel, Netlify, AWS S3 + CloudFront
 - Traditional web hosting with static file support
 
-## 👨‍💻 Developer
+<!-- ## 👨‍💻 Developer
 
 **[Your Name]**
 - Portfolio: [Your Portfolio URL]
 - LinkedIn: [Your LinkedIn]
 - GitHub: [Your GitHub]
-- Email: [Your Email]
+- Email: [Your Email] -->
 
 ## 📄 License
 
