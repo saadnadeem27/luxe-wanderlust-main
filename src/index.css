@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Travel Website Design System - All colors MUST be HSL */
+
+@layer base {
+  :root {
+    /* Premium Travel Color Palette */
+    --background: 0 0% 100%;
+    --foreground: 215 25% 27%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    /* Ocean Deep Blue - Primary Brand */
+    --primary: 220 83% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Sky Blue - Secondary */
+    --secondary: 199 89% 48%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Soft Cloud - Muted */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Sunset Orange - Accent */
+    --accent: 24 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Coral Pink - Warm Accent */
+    --warm: 340 82% 52%;
+    --warm-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 220 83% 53%;
+
+    --radius: 12px;
+
+    /* Premium gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(220, 30%, 20%) 0%, hsl(240, 40%, 30%) 50%, hsl(260, 50%, 40%) 100%);
+    --gradient-sunset: linear-gradient(135deg, hsl(20, 90%, 60%) 0%, hsl(40, 85%, 55%) 50%, hsl(60, 80%, 50%) 100%);
+    --gradient-ocean: linear-gradient(135deg, hsl(200, 80%, 50%) 0%, hsl(220, 70%, 40%) 100%);
+    --gradient-premium: linear-gradient(135deg, hsl(280, 60%, 50%) 0%, hsl(320, 70%, 60%) 100%);
+    --gradient-luxury: linear-gradient(135deg, hsl(25, 95%, 53%) 0%, hsl(14, 91%, 54%) 50%, hsl(5, 85%, 63%) 100%);
+    --gradient-radial: radial-gradient(circle at center, hsl(var(--primary) / 0.1) 0%, transparent 70%);
+    
+    /* Premium Shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(220 83% 53% / 0.1);
+    --shadow-medium: 0 8px 30px -4px hsl(220 83% 53% / 0.15);
+    --shadow-strong: 0 20px 50px -12px hsl(220 83% 53% / 0.25);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 215 28% 17%;
+    --foreground: 0 0% 95%;
+
+    --card: 215 28% 17%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 215 28% 17%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 199 89% 48%;
+    --primary-foreground: 215 28% 17%;
+
+    --secondary: 220 83% 53%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 215 25% 27%;
+    --muted-foreground: 217 10% 65%;
+
+    --accent: 24 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --warm: 340 82% 52%;
+    --warm-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
+    --ring: 199 89% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
