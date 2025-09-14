@@ -5,6 +5,8 @@ A modern, responsive travel website showcasing curated luxury destinations with 
 <!-- ## 🚀 Live Demo
 
 **URL**: [link here) -->
+<!-- Portfolio preview image: place your screenshot at `public/luxe-wanderlust-portfolio.png` -->
+![Portfolio Preview](public/luxe-wanderlust-portfolio.png)
 
 ## ✨ Features
 
